@@ -1,3 +1,4 @@
 node_modules/
 transcripts/
 .DS_Store
+out/

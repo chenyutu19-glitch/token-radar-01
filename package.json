@@ -1,1 +1,1 @@
-{"description":"Token launch radar: rank pre-token DeFi protocols by implied launch value.","engines":{"node":">=22.18"},"license":"MIT","name":"token-radar-01","private":true,"scripts":{"build":"node main.ts","check":"node main.ts --check"},"type":"module","version":"1.0.0"}
+{"description":"Token launch radar: rank pre-token DeFi protocols by implied launch value.","engines":{"node":">=22.18"},"license":"MIT","name":"token-radar-01","private":true,"type":"module","version":"1.0.0"}
