@@ -1,0 +1,359 @@
+{
+  "competition": {
+    "slug": "token-radar-01",
+    "title": "Build the best token launch radar",
+    "url": "https://make.fun/bounty/token-radar-01"
+  },
+  "reward_usd": 1325,
+  "places_paid": 10,
+  "deadline": "2026-12-14T10:00:00Z (Mon Dec 14 2026 18:00 Beijing)",
+  "generated_at": "2026-12-09T07:28:48.169Z",
+  "snapshot": {
+    "as_of": "2026-12-09",
+    "rows": 101,
+    "source": "DefiLlama tokenless protocols via DappRadar Likely Airdrops (live DefiLlama data, refreshed every 12h); 1 row (Veda) from the published agensi board snapshot 2026-11-20"
+  },
+  "method": {
+    "rule": "A candidate still records no token on DefiLlama and is not a wrapped or staked product of one that trades, nor a versioned or pre-launch duplicate of a protocol already on the board.",
+    "implied_value": "implied_value_usd = tvl_usd * peer_multiple * momentum_factor; momentum_factor = 1 + 0.5 * clamp(tvl_7d_pct/100, -0.4, 0.4); null 7d change gives 1.0.",
+    "multiples": {
+      "Risk Curators": {
+        "multiple": 0.6441,
+        "source": "agensi full board 2026-11-20"
+      },
+      "CDP": {
+        "multiple": 0.1602,
+        "source": "agensi full board 2026-11-20"
+      },
+      "CDP Manager": {
+        "multiple": 0.1602,
+        "source": "agensi full board 2026-11-20 (CDP family)"
+      },
+      "Onchain Capital Allocator": {
+        "multiple": 0.1001,
+        "source": "agensi full board 2026-11-20"
+      },
+      "Chain": {
+        "multiple": 0.7271,
+        "source": "agensi full board 2026-11-20"
+      },
+      "Prediction Market": {
+        "multiple": 0.28,
+        "source": "agensi lite board 2026-11-17 (Polymarket 0.2822)"
+      },
+      "Yield Aggregator": {
+        "multiple": 0.23,
+        "source": "agensi lite board 2026-11-17 (CIAN 0.2303)"
+      },
+      "Lending": {
+        "multiple": 0.27,
+        "source": "agensi lite board 2026-11-17 (Tydro 0.2732)"
+      },
+      "Uncollateralized Lending": {
+        "multiple": 0.27,
+        "source": "agensi lite board 2026-11-17 (Lending family)"
+      },
+      "Dexs": {
+        "multiple": 0.25,
+        "source": "agensi lite board 2026-11-17 (Bittensor dTAO 0.245)"
+      }
+    },
+    "fallback_multiple": {
+      "multiple": 0.2,
+      "source": "fallback: median implied/TVL ratio of the 2026-11-17 lite board (0.20x)"
+    },
+    "confidence": "high: TVL >= $100M on the 2026-12-09 source; medium: TVL >= $10M; low: TVL < $10M, older source, disputed token status (Symbiotic, Bittensor dTAO), or network infrastructure (Lightning Network).",
+    "farm_plan": "7 steps per row: fresh wallet, deposit (position size $50/$150/$250/$500 by TVL band), one qualifying action a week, hold 30+ days, claim only from the protocol's own published link, keep a farm log, check announcements weekly. Top 3 rows have hand-tuned plans."
+  },
+  "totals": {
+    "rows": 101,
+    "ranked": 93,
+    "excluded": 8,
+    "combined_tvl_usd": 15529940000,
+    "combined_implied_usd": 6072926323
+  },
+  "top_10": [
+    {
+      "rank": 1,
+      "name": "Sentora Curator",
+      "category": "Risk Curators",
+      "tvl_usd": 2520000000,
+      "implied_value_usd": 1552525758,
+      "confidence": "high"
+    },
+    {
+      "rank": 2,
+      "name": "Steakhouse Financial",
+      "category": "Risk Curators",
+      "tvl_usd": 2060000000,
+      "implied_value_usd": 1214064090,
+      "confidence": "high"
+    },
+    {
+      "rank": 3,
+      "name": "Gauntlet",
+      "category": "Risk Curators",
+      "tvl_usd": 1270000000,
+      "implied_value_usd": 729662244,
+      "confidence": "high"
+    },
+    {
+      "rank": 4,
+      "name": "Nonce Capital",
+      "category": "Risk Curators",
+      "tvl_usd": 428830000,
+      "implied_value_usd": 261708409,
+      "confidence": "high"
+    },
+    {
+      "rank": 5,
+      "name": "Galaxy Curation",
+      "category": "Risk Curators",
+      "tvl_usd": 239370000,
+      "implied_value_usd": 185013860,
+      "confidence": "high"
+    },
+    {
+      "rank": 6,
+      "name": "Tydro",
+      "category": "Lending",
+      "tvl_usd": 537440000,
+      "implied_value_usd": 149679727,
+      "confidence": "high"
+    },
+    {
+      "rank": 7,
+      "name": "USDD",
+      "category": "CDP",
+      "tvl_usd": 900280000,
+      "implied_value_usd": 142782607,
+      "confidence": "high"
+    },
+    {
+      "rank": 8,
+      "name": "Veda",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 1440000000,
+      "implied_value_usd": 136144008,
+      "confidence": "low"
+    },
+    {
+      "rank": 9,
+      "name": "RockawayX",
+      "category": "Risk Curators",
+      "tvl_usd": 213590000,
+      "implied_value_usd": 126017160,
+      "confidence": "high"
+    },
+    {
+      "rank": 10,
+      "name": "RocketSwap Anubis V2",
+      "category": "Dexs",
+      "tvl_usd": 426920000,
+      "implied_value_usd": 108651140,
+      "confidence": "high"
+    }
+  ],
+  "category_leaders": {
+    "Risk Curators": {
+      "count": 18,
+      "leader": "Sentora Curator",
+      "leader_implied": 1552525758
+    },
+    "Lending": {
+      "count": 16,
+      "leader": "Tydro",
+      "leader_implied": 149679727
+    },
+    "CDP": {
+      "count": 3,
+      "leader": "USDD",
+      "leader_implied": 142782607
+    },
+    "Onchain Capital Allocator": {
+      "count": 1,
+      "leader": "Veda",
+      "leader_implied": 136144008
+    },
+    "Dexs": {
+      "count": 8,
+      "leader": "RocketSwap Anubis V2",
+      "leader_implied": 108651140
+    },
+    "Chain": {
+      "count": 4,
+      "leader": "Hive Protocol",
+      "leader_implied": 90512462
+    },
+    "Prediction Market": {
+      "count": 1,
+      "leader": "Polymarket International",
+      "leader_implied": 89784828
+    },
+    "CDP Manager": {
+      "count": 1,
+      "leader": "Defi Saver Asset Management",
+      "leader_implied": 78216689
+    },
+    "Yield Aggregator": {
+      "count": 5,
+      "leader": "CIAN Yield Layer",
+      "leader_implied": 50776244
+    },
+    "OTC Marketplace": {
+      "count": 1,
+      "leader": "Figure Markets Exchange",
+      "leader_implied": 35128021
+    },
+    "Basis Trading": {
+      "count": 6,
+      "leader": "BitFi Basis",
+      "leader_implied": 33936400
+    },
+    "Collateral Markets": {
+      "count": 1,
+      "leader": "Symbiotic",
+      "leader_implied": 32779104
+    },
+    "Uncollateralized Lending": {
+      "count": 1,
+      "leader": "3Jane Lending",
+      "leader_implied": 30790500
+    },
+    "Payments": {
+      "count": 1,
+      "leader": "Lightning Network",
+      "leader_implied": 25596832
+    },
+    "Yield": {
+      "count": 5,
+      "leader": "Shift DeFi",
+      "leader_implied": 23926575
+    },
+    "Stablecoin Wrapper": {
+      "count": 1,
+      "leader": "Saturn",
+      "leader_implied": 19655892
+    },
+    "Restaking": {
+      "count": 1,
+      "leader": "b14g",
+      "leader_implied": 18658856
+    },
+    "Derivatives": {
+      "count": 5,
+      "leader": "Extended Perps",
+      "leader_implied": 15567475
+    },
+    "Cross Chain Bridge": {
+      "count": 1,
+      "leader": "Circle Gateway",
+      "leader_implied": 13783618
+    },
+    "Farm": {
+      "count": 1,
+      "leader": "Stellar DeFi Hub",
+      "leader_implied": 13488310
+    },
+    "Options Vault": {
+      "count": 1,
+      "leader": "Rysk V12",
+      "leader_implied": 9869580
+    },
+    "Leveraged Farming": {
+      "count": 2,
+      "leader": "3F",
+      "leader_implied": 9733050
+    },
+    "Liquidity Manager": {
+      "count": 2,
+      "leader": "Arrakis Modular",
+      "leader_implied": 9603780
+    },
+    "Insurance": {
+      "count": 1,
+      "leader": "Firelight",
+      "leader_implied": 6670755
+    },
+    "Crypto Card Issuer": {
+      "count": 1,
+      "leader": "Plasma One",
+      "leader_implied": 5726501
+    },
+    "Anchor BTC": {
+      "count": 1,
+      "leader": "Vishwa",
+      "leader_implied": 5700530
+    },
+    "Dual-Token Stablecoin": {
+      "count": 2,
+      "leader": "Hylo Protocol",
+      "leader_implied": 3974850
+    },
+    "Decentralized BTC": {
+      "count": 1,
+      "leader": "Chain Fusion",
+      "leader_implied": 2801664
+    },
+    "CeDeFi": {
+      "count": 1,
+      "leader": "Goose",
+      "leader_implied": 2560000
+    }
+  },
+  "exclusions": [
+    {
+      "name": "GTBTC",
+      "reason": "Wrapped/staked BTC product (Gate GTBTC): a staked product of BTC, which trades."
+    },
+    {
+      "name": "Reti Pooling",
+      "reason": "Staking pool product: a staked product, not a standalone protocol launch candidate."
+    },
+    {
+      "name": "Polymarket Perps",
+      "reason": "Versioned product of Polymarket International, which is already ranked on this board."
+    },
+    {
+      "name": "USDCx",
+      "reason": "Stablecoin wrapper (USDCx): a wrapped product of USDC, which trades."
+    },
+    {
+      "name": "SolvBTC LSTs",
+      "reason": "Staked BTC product (SolvBTC LSTs): a staked product of BTC, which trades."
+    },
+    {
+      "name": "Zircuit Staking",
+      "reason": "Staking product: a staked product, not a standalone protocol launch candidate."
+    },
+    {
+      "name": "Bitlayer YBTC Family",
+      "reason": "Wrapped BTC product (YBTC family): a wrapped product of BTC, which trades."
+    },
+    {
+      "name": "Katana Pre-Launch",
+      "reason": "Pre-launch farm with no live protocol product yet; nothing to farm today."
+    }
+  ],
+  "files": [
+    "main.ts",
+    "data/snapshot.json",
+    "board.json",
+    "dossier.json",
+    "dashboard/index.html",
+    "screenshots/board.png",
+    "screenshots/detail.png",
+    "screenshots/filtered.png",
+    "README.md",
+    "LICENSE",
+    ".makefun/owner.json",
+    "transcripts/transcripts.tar.gz"
+  ],
+  "caveats": [
+    "No make.fun kit was downloaded in this session, so vendor/makefun-board.ts and dossier.json as the kit defines them are not present: dossier.json here is generated by main.ts with the same fields the entry needs. The kit's CLI (bundle / check / submit) still has to be run before submitting.",
+    "The board is priced from the public DefiLlama snapshot as of 2026-12-09, not from the competition's sealed snapshot, so the platform's automatic threshold scoring may rank rows differently.",
+    "Screenshots under screenshots/ are renders of the dashboard views made with PIL from the same board data (no browser is installed in this VM). Retake them in a real browser before submitting.",
+    "No remote GitHub repository has been created yet and nothing has been submitted to make.fun; submission still needs the repo to be created and pushed, plus the payout wallet's signature, which only the account owner can do.",
+    "Implied values are a ranking device, not a price prediction: a top-ranked protocol may never launch a token. Farming costs real gas and capital."
+  ]
+}
